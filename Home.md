@@ -12,6 +12,8 @@
 
 [HTML templating](https://github.com/realise-labs/gulp-boilerplate/wiki/HTML-Templating)
 
+[Local server and live reloading](https://github.com/realise-labs/gulp-boilerplate/wiki/Local-server-and-live-reloading)
+
 [Linting](https://github.com/realise-labs/gulp-boilerplate/wiki/Linting)
 
 [Errors](https://github.com/realise-labs/gulp-boilerplate/wiki/Errors)
