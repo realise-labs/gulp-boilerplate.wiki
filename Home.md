@@ -8,7 +8,7 @@
 
 [Multiple JS files without ES6 modules](https://github.com/realise-labs/gulp-boilerplate/wiki/Multiple-JS-files-without-ES6-modules) (todo)
 
-[SASS](https://github.com/realise-labs/gulp-boilerplate/wiki/SASS) (todo)
+[SASS](https://github.com/realise-labs/gulp-boilerplate/wiki/SASS)
 
 [HTML templating](https://github.com/realise-labs/gulp-boilerplate/wiki/HTML-Templating) (todo)
 
