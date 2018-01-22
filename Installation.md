@@ -4,7 +4,7 @@ To get started you will need to download a copy of the boilerplate.
 
 You can either download it as a zip file from here: [https://github.com/realise-labs/gulp-boilerplate/archive/master.zip](https://github.com/realise-labs/gulp-boilerplate/archive/master.zip)
 
-Or by export it from Git:
+**Or** by exporting it from Git:
 
 ```
 git clone https://github.com/realise-labs/gulp-boilerplate.git
@@ -33,7 +33,7 @@ Double click the install.bat file in the project root or navigate to the root di
 npm install
 ```
 
-Or if you don't want to use the command-line there is a batch file to do this for you:
+**Or** if you don't want to use the command-line there is a batch file to do this for you:
 
 ```
 install.bat
