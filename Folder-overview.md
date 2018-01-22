@@ -20,4 +20,4 @@ It will contain the following folders:
 * scripts - JavaScript files should all live here
 * styles - SASS files should all live here
 
-Files are the root of this folder will be copied directly to the "dist" folder - though .html files will go through HTML templating first.
+Files at the root of this folder will be copied directly to the "dist" folder - though .html files will go through HTML templating first.
