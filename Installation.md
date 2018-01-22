@@ -44,4 +44,6 @@ install.bat
 
 ## Boom!
 
-You now have the gulp-boilerplate installed in your local project. Congratulations. 
+You now have the gulp-boilerplate installed in your local project. Congratulations.
+
+To get started developing, read about the [Main tasks](https://github.com/realise-labs/gulp-boilerplate/wiki/Main-tasks)
