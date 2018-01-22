@@ -24,12 +24,15 @@ Double click the install.bat file in the project root or navigate to the root di
 npm install
 ```
 
-Or there is a bat file to do this for you:
+Or if you don't want to use the command-line there is a batch file to do this for you:
 
 ```
 install.bat
 ```
 
-**DO NOT add the node_modules folder to source control.**
+**DO NOT add the node_modules folder to source control!**
 
-Boom! You now have the gulp-boilerplate installed in your local project. Congratulations. 
+
+## Boom!
+
+You now have the gulp-boilerplate installed in your local project. Congratulations. 
