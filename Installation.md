@@ -1,5 +1,14 @@
 ## Download from GitHub
 
+To get started you will need to download a copy of the boilerplate.
+
+You can either download it as a zip file from here: [https://github.com/realise-labs/gulp-boilerplate/archive/master.zip](https://github.com/realise-labs/gulp-boilerplate/archive/master.zip)
+
+Or by export it from Git:
+
+```
+git clone https://github.com/realise-labs/gulp-boilerplate.git
+```
 
 
 ## Install Node
