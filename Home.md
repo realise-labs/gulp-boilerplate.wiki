@@ -16,6 +16,6 @@
 
 [Linting](https://github.com/realise-labs/gulp-boilerplate/wiki/Linting)
 
-[Errors](https://github.com/realise-labs/gulp-boilerplate/wiki/Errors) (todo)
+[Errors](https://github.com/realise-labs/gulp-boilerplate/wiki/Errors)
 
 [Common issues](https://github.com/realise-labs/gulp-boilerplate/wiki/Common-issues) (todo)
