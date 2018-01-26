@@ -32,6 +32,8 @@ Or you can export multiple things from the same external file:
 import { rounding, random, bob } from './helpers';
 ```
 
+"import" statements need to appear at the top level and should be the first lines in the file (even before 'use strict';)
+
 ## Exporting code
 Todo
 
