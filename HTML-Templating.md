@@ -60,3 +60,21 @@ It does expect to receive an array from the JSON file though, so you will need t
 }
 ]
 ```
+
+## Other logic
+
+The HTML templating can handle "if" and "for" statements too:
+
+```
+@@if (name === 'test') {
+  <strong>Testing</strong>
+}
+```
+
+```
+<ul>
+  @@for (var i = 0; i < arr.length; i++) {
+    <li>`+arr[i]+`</li>
+  }
+</ul>
+```
