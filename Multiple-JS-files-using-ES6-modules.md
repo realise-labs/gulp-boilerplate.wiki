@@ -35,7 +35,27 @@ import { rounding, random, bob } from './helpers';
 "import" statements need to appear at the top level and should be the first lines in the file (even before 'use strict';)
 
 ## Exporting code
-Todo
+
+You can of course only export from another file, if that file has been set to export something.
+
+Define what you want to export then call this at the end of the file:
+
+```
+function Audioplayer() {
+  ...
+}
+
+export default AudioPlayer;
+```
+
+If you want to export more than one thing from the same file then use the following syntax:
+
+```
+export { firstThing, thatOtherThing };
+```
 
 ## Non ES6 modules
-Todo
+
+Importing from code (particularly vendor/third-party libraries) can be problematic if it hasn't been written with ES6 module support (even Node/AMD support won't do).
+
+Your options here are to either modify the code so that it exports what you need, or to revert to an old school approach of including that file directly into your HTML.
