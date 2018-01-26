@@ -1,1 +1,1 @@
-Todo
+List guidance on common issues that may arise when using the boilerplate.
