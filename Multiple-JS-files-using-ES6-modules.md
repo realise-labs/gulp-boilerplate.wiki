@@ -1,1 +1,39 @@
+By using Babelify, the boilerplate includes support for using ES6 modules.
+
+/src/scripts/main.js provides the entry point for compiling together everything that will go into /dist/scripts/main.min.js
+
+You should (in theory) only need to include this one JS file in your HTML (already included). It will include all vendor code as well.
+
+
+## Importing from other files
+
+You can use the "import" statement to load code from other files. 
+
+To run the code in polyfills.js (not not have it accessible - ie it doesn't export anything) do:
+
+```
+import './polfills';
+```
+
+To load in code from another file and then use it, you can do the following (if a "default" export has been set). Vue will then available as a variable/function within your code.
+
+```
+import Vue from './vendor/vue';
+```
+
+If a "default" export hasn't been set in the external file then you need to specify what it is you want to export from it like this:
+
+```
+import { events } from './events';
+```
+
+Or you can export multiple things from the same external file:
+```
+import { rounding, random, bob } from './helpers';
+```
+
+## Exporting code
+Todo
+
+## Non ES6 modules
 Todo
