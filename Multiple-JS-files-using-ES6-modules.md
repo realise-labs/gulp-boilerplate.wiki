@@ -53,9 +53,3 @@ If you want to export more than one thing from the same file then use the follow
 ```
 export { firstThing, thatOtherThing };
 ```
-
-## Non ES6 modules
-
-Importing from code (particularly vendor/third-party libraries) can be problematic if it hasn't been written with ES6 module support (even Node/AMD support won't do).
-
-Your options here are to either modify the code so that it exports what you need, or to revert to an old school approach of including that file directly into your HTML.
