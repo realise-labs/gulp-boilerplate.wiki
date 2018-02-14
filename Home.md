@@ -15,6 +15,7 @@
 [Multiple JS files using ES6 modules](https://github.com/realise-labs/gulp-boilerplate/wiki/Multiple-JS-files-using-ES6-modules)
 
 [Multiple JS files without ES6 modules](https://github.com/realise-labs/gulp-boilerplate/wiki/Multiple-JS-files-without-ES6-modules)
+
 [Linting](https://github.com/realise-labs/gulp-boilerplate/wiki/Linting)
 
 [Errors](https://github.com/realise-labs/gulp-boilerplate/wiki/Errors)
