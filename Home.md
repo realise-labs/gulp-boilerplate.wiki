@@ -1,5 +1,7 @@
 [Quick start](https://github.com/realise-labs/gulp-boilerplate/wiki/Quick-start)
 
+***
+
 [Installation](https://github.com/realise-labs/gulp-boilerplate/wiki/Installation)
 
 [Main tasks](https://github.com/realise-labs/gulp-boilerplate/wiki/Main-tasks)
