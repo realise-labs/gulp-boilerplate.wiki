@@ -16,8 +16,9 @@ This is where all the development work should take place. Files here are then co
 It will contain the following folders:
 * **data** - JSON files referenced by the HTML templating should live here, this folder will not end up in "dist"
 * **images** - Image files - JPGs, PNGs, SVGs, etc should live here. During the "develop" task they will just be copied, but during the "build" task they will be optimised before reaching the "dist" folder.
+* **pages** - HTML files should all go here. The contents will go through HTML templating before being copied to the root of the "dist" folder.
 * **includes** - Template files referenced by the HTML templating should live here, this folder will not end up in "dist"
 * **scripts** - JavaScript files should all live here
 * **styles** - SASS files should all live here
 
-Files at the root of this folder will be copied directly to the "dist" folder - though .html files will go through HTML templating first.
+Files at the root of this folder will be copied directly to the "dist" folder - note that HTML files should go in the /pages folder though.
