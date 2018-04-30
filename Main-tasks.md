@@ -27,7 +27,6 @@ When you are ready to move code up to production, you should instead run the "bu
 * SASS to CSS compilation
 * HTML templating
 * Error catching and linting
-* Image minification
 * JS minificiation
 * CSS minification
 
@@ -43,9 +42,25 @@ gulp build
 build.bat
 ```
 
+## Image minification
+The optimisation of images is done in the "src" folder and there is a workflow for this that can be triggered by running:
+```
+gulp image-min
+```
+
+## Release
+This workflow will simply copy the contents of the "dist" folder into the "release" folder and be triggered by running:
+```
+gulp release
+```
 
 ## The "dist" folder
 
 Note that both the "develop" and "build" tasks will output to the "dist" folder, overwriting existing content.
 
-Therefore you should never edit content directly in the "dist" folder or commit to source control (unless this is part of the expected deployment process).
+Therefore you should never edit content directly in the "dist" folder or commit to source control.
+
+
+## The "release" folder
+
+This folder acts like the "dist" folder but is code is ready for deployment and not being actively developed. Unlike "dist", this folder can be committed to source control.
