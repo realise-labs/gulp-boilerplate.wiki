@@ -19,3 +19,9 @@ To build a release version of the project run:
 ```
 gulp build
 ```
+
+The /release folder can then be used for deploying production-ready files from. Once you have run "build" you can run (and then commit the folder): 
+
+```
+gulp release
+```
