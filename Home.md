@@ -14,6 +14,8 @@
 
 [HTML templating](https://github.com/realise-labs/gulp-boilerplate/wiki/HTML-Templating)
 
+[Image minification](https://github.com/realise-labs/gulp-boilerplate/wiki/Image-minification)
+
 [Multiple JS files using ES6 modules](https://github.com/realise-labs/gulp-boilerplate/wiki/Multiple-JS-files-using-ES6-modules)
 
 [Multiple JS files without ES6 modules](https://github.com/realise-labs/gulp-boilerplate/wiki/Multiple-JS-files-without-ES6-modules)
