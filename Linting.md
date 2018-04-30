@@ -4,4 +4,6 @@ These are checks for non-critical issues but which may produce errors later on, 
 
 The linters should result in warnings rather than errors so shouldn't break up your build. They can be ignored but this isn't recommended.
 
+Should you wish to turn linting off completely, this can be done editing "/config.json" and changing the "linting" value to false.
+
 The JS and CSS rules are inspired by [http://airbnb.io/projects/styleguides/](http://airbnb.io/projects/styleguides/)
