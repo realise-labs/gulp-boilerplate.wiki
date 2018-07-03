@@ -1,80 +1,37 @@
-The HTML templating is currently powered by this plugin: https://github.com/coderhaoxin/gulp-file-include
+HTML templating was **previously** powered by [gulp-file-include](https://github.com/coderhaoxin/gulp-file-include) but we have since switched to using [gulp-nunjucks](https://github.com/sindresorhus/gulp-nunjucks) as it better supported and more fully featured.
 
 ## Including content from another file
 
 You can include the content of another file directly like this:
 
 ```
-@@include('./includes/view.html')
+{% include "./includes/sample.html" %}
 ```
 
 
-## Combining with inline JSON data
+## Combining with JSON data
 
-Or you can pass JSON data along to it:
-
-```
-@@include('./includes/var.html', {
-  "name": "haoxin",
-  "age": 12345,
-  "socials": {
-    "fb": "facebook.com/include",
-    "tw": "twitter.com/include"
-  }
-})
-```
-
-And then inject those variables (within var.html) like this:
+Everything in the /data folder will be combined into a single JSON object that you import from into your markup:
 
 ```
-<label>@@age</label>
-<strong>@@socials.fb</strong>
-```
-
-
-## Combining with JSON data from an external file
-
-Annoyingly you **can't** do this:
-
-```
-@@include('./includes/var.html', './data/content.json')
-```
-
-But you can achieve the same result by misusing the loop function:
-
-```
-@@loop('./includes/var.html', './data/content.json')
-```
-
-It does expect to receive an array from the JSON file though, so you will need to do this:
-
-```
-[
-{
-  "name": "haoxin",
-  "age": 12345,
-  "socials": {
-    "fb": "facebook.com/include",
-    "tw": "twitter.com/include"
-  }
-}
-]
+<label>{{ title }}</label>
+<strong>{{ intro.text }}</strong>
 ```
 
 ## Other logic
 
-The HTML templating can handle "if" and "for" statements too:
+Nunjucks can handle "if" and "for" statements too:
 
 ```
-@@if (name === 'test') {
+{% if name === 'test' %}
   <strong>Testing</strong>
-}
+{% endif %}
 ```
 
 ```
 <ul>
-  @@for (var i = 0; i < arr.length; i++) {
-    <li>`+arr[i]+`</li>
-  }
+  {% for item in items %}
+    <li>{{ item.title }}</li>
+  {% endfor %}
 </ul>
 ```
